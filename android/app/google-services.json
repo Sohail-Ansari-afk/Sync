@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "955014613239",
+    "project_id": "sync-472205",
+    "storage_bucket": "sync-472205.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955014613239:android:your_android_app_id",
+        "android_client_info": {
+          "package_name": "com.example.social_music_reel_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955014613239-1tqr1ld2364v0qo9t7r7csd6gdtcuq4m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "your_api_key_here"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955014613239-1tqr1ld2364v0qo9t7r7csd6gdtcuq4m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

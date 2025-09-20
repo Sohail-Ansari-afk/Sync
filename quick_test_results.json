@@ -1,0 +1,177 @@
+{
+  "timestamp": "2025-09-20T11:52:02.003067",
+  "total_tests": 42,
+  "passed_tests": 39,
+  "failed_tests": 3,
+  "success_rate": 92.85714285714286,
+  "results": [
+    {
+      "test": "Flutter Installation",
+      "success": false
+    },
+    {
+      "test": "Flutter project configuration",
+      "success": true
+    },
+    {
+      "test": "Main application file",
+      "success": true
+    },
+    {
+      "test": "Supabase configuration",
+      "success": true
+    },
+    {
+      "test": "Authentication service",
+      "success": true
+    },
+    {
+      "test": "Profile service",
+      "success": true
+    },
+    {
+      "test": "Auth state provider",
+      "success": true
+    },
+    {
+      "test": "Supabase type definitions",
+      "success": true
+    },
+    {
+      "test": "Login screen",
+      "success": true
+    },
+    {
+      "test": "Signup screen",
+      "success": true
+    },
+    {
+      "test": "Profile setup screen",
+      "success": true
+    },
+    {
+      "test": "Forgot password screen",
+      "success": true
+    },
+    {
+      "test": "Phone auth screen",
+      "success": true
+    },
+    {
+      "test": "Android manifest",
+      "success": true
+    },
+    {
+      "test": "iOS configuration",
+      "success": true
+    },
+    {
+      "test": "Supabase Flutter package",
+      "success": true
+    },
+    {
+      "test": "State management",
+      "success": true
+    },
+    {
+      "test": "Google Sign-In",
+      "success": true
+    },
+    {
+      "test": "Supabase URL configured",
+      "success": true
+    },
+    {
+      "test": "Supabase Anon Key configured",
+      "success": true
+    },
+    {
+      "test": "Deep link scheme",
+      "success": true
+    },
+    {
+      "test": "Storage bucket configuration",
+      "success": true
+    },
+    {
+      "test": "Storage bucket configuration",
+      "success": true
+    },
+    {
+      "test": "Storage bucket configuration",
+      "success": true
+    },
+    {
+      "test": "Storage bucket configuration",
+      "success": true
+    },
+    {
+      "test": "Email sign-in method",
+      "success": true
+    },
+    {
+      "test": "Google sign-in method",
+      "success": true
+    },
+    {
+      "test": "Apple sign-in method",
+      "success": true
+    },
+    {
+      "test": "Email sign-up method",
+      "success": true
+    },
+    {
+      "test": "Google sign-up method",
+      "success": true
+    },
+    {
+      "test": "Profile update method",
+      "success": true
+    },
+    {
+      "test": "Password reset method",
+      "success": true
+    },
+    {
+      "test": "Phone OTP method",
+      "success": true
+    },
+    {
+      "test": "Android deep link scheme",
+      "success": true
+    },
+    {
+      "test": "iOS deep link scheme",
+      "success": true
+    },
+    {
+      "test": "iOS URL types configuration",
+      "success": true
+    },
+    {
+      "test": "Flutter Dependencies",
+      "success": false
+    },
+    {
+      "test": "Flutter Analysis",
+      "success": false
+    },
+    {
+      "test": "Initial database schema",
+      "success": true
+    },
+    {
+      "test": "Database seed data",
+      "success": true
+    },
+    {
+      "test": "Supabase configuration",
+      "success": true
+    },
+    {
+      "test": "Supabase documentation",
+      "success": true
+    }
+  ]
+}

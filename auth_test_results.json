@@ -1,0 +1,104 @@
+{
+  "total": 16,
+  "passed": 2,
+  "failed": 14,
+  "success_rate": 12.5,
+  "results": [
+    {
+      "test": "Supabase Connection",
+      "success": false,
+      "message": "Invalid URL '\\x16/rest/v1/': No scheme supplied. Perhaps you meant https://\u0016/rest/v1/?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Flutter Compilation",
+      "success": false,
+      "message": "[WinError 2] The system cannot find the file specified",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Android Deep Links",
+      "success": true,
+      "message": "Deep link scheme configured",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "iOS Deep Links",
+      "success": true,
+      "message": "Deep link scheme configured",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Storage Buckets",
+      "success": false,
+      "message": "Invalid URL '\\x16/storage/v1/bucket': No scheme supplied. Perhaps you meant https://\u0016/storage/v1/bucket?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Email Signup",
+      "success": false,
+      "message": "Invalid URL '\\x16/auth/v1/signup': No scheme supplied. Perhaps you meant https://\u0016/auth/v1/signup?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Email Signin",
+      "success": false,
+      "message": "Invalid URL '\\x16/auth/v1/token?grant_type=password': No scheme supplied. Perhaps you meant https://\u0016/auth/v1/token?grant_type=password?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Magic Link",
+      "success": false,
+      "message": "Invalid URL '\\x16/auth/v1/otp': No scheme supplied. Perhaps you meant https://\u0016/auth/v1/otp?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Phone OTP",
+      "success": false,
+      "message": "Invalid URL '\\x16/auth/v1/otp': No scheme supplied. Perhaps you meant https://\u0016/auth/v1/otp?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Password Reset",
+      "success": false,
+      "message": "Invalid URL '\\x16/auth/v1/recover': No scheme supplied. Perhaps you meant https://\u0016/auth/v1/recover?",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Profile Creation",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Profile Read",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Profile Update",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "User Interests",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "Follow System",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    },
+    {
+      "test": "RLS Policies",
+      "success": false,
+      "message": "No user ID available",
+      "timestamp": "11:47:21"
+    }
+  ]
+}
